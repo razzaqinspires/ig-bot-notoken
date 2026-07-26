@@ -1,0 +1,32 @@
+# Git
+.git
+.github
+
+# Development
+.vscode
+.idea
+
+# Environment
+.env
+.env.*
+session.json
+
+# Documentation Source
+docs/
+examples/
+tests/
+test/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Config
+.eslintrc*
+.prettierrc*
+.editorconfig
+
+# Misc
+.DS_Store
+Thumbs.db
